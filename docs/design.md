@@ -106,8 +106,8 @@ Rules for turning a program line into an entry:
 
 ## The page
 
-One page, `index.html`, with `<meta name="robots" content="noindex, nofollow">` and a `robots.txt`
-that disallows everything.
+One page, `index.html`, with `<meta name="robots" content="noindex, nofollow">`. (A `robots.txt`
+in a project subfolder is ignored by search engines, so none is used.)
 
 ```
  ┌──────────────────────────────────────────────────────────────┐
