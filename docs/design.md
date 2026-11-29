@@ -151,7 +151,7 @@ space, no images needed. Accessible contrast and keyboard-friendly controls.
 
 ```
 almsg-repertoire/
-  index.html  styles.css  app.js  robots.txt
+  index.html  styles.css  app.js  lib.js  favicon.svg
   data/performances.json  data/members.json
   tools/extract_docx.py      # Gmail RAW message → docx text
   tools/validate.py          # schema check, duplicate check, no surnames, default-piano check
