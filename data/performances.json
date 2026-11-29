@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "meetings": [
   {
    "date": "2025-11-22",
@@ -5276,20 +5276,6 @@
      "original": "Kathleen - Hallelujah by Leonard Cohen ~ 1.5 mn"
     },
     {
-     "piece": "Etude in C major",
-     "composer": "Anton Diabelli",
-     "performers": [
-      {
-       "name": "Barbara L.",
-       "instrument": "Piano"
-      }
-     ],
-     "length": "~1 min",
-     "minutes": 1,
-     "wip": false,
-     "original": "Barbara - Etude in C Major by Anton Diabelli (1781-1858) ~1 mn"
-    },
-    {
      "piece": "Waldszenen, Op. 82: I. Eintritt",
      "composer": "Robert Schumann",
      "performers": [
@@ -5400,20 +5386,6 @@
      "minutes": null,
      "wip": false,
      "original": "Kathleen, piano - Spiegel im Spiegel by Arvo Part"
-    },
-    {
-     "piece": "This Guy's Disguised",
-     "composer": "Bradley Sowash",
-     "performers": [
-      {
-       "name": "Barbara L.",
-       "instrument": "Piano"
-      }
-     ],
-     "length": "~1 min",
-     "minutes": 1,
-     "wip": false,
-     "original": "Barbara - This Guy's Disguised by Bradley Sowash (b. 1960) ~1 mn"
     },
     {
      "piece": "Prelude No. 1 in C major, BWV 846 (Well-Tempered Clavier)",
