@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "meetings": [
   {
    "date": "2025-11-22",
@@ -5252,6 +5252,196 @@
      "minutes": 3.5,
      "wip": false,
      "original": "Kaylene, viola – JS Bach Suite No 1 Menuetto 1&2 3.5 mn"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "format": "Zoom",
+   "venue": null,
+   "source": "Meeting ALMSG - November 28th, 2026.docx",
+   "performances": [
+    {
+     "piece": "Hallelujah",
+     "composer": "Leonard Cohen",
+     "performers": [
+      {
+       "name": "Kathleen B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1.5 min",
+     "minutes": 1.5,
+     "wip": false,
+     "original": "Kathleen - Hallelujah by Leonard Cohen ~ 1.5 mn"
+    },
+    {
+     "piece": "Etude in C major",
+     "composer": "Anton Diabelli",
+     "performers": [
+      {
+       "name": "Barbara L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1 min",
+     "minutes": 1,
+     "wip": false,
+     "original": "Barbara - Etude in C Major by Anton Diabelli (1781-1858) ~1 mn"
+    },
+    {
+     "piece": "Waldszenen, Op. 82: I. Eintritt",
+     "composer": "Robert Schumann",
+     "performers": [
+      {
+       "name": "José",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~2 min",
+     "minutes": 2,
+     "wip": false,
+     "original": "José - Schumann's Waldszenen, Op. 82: I. Eintritt ~ 2mn"
+    },
+    {
+     "piece": "Prelude VII",
+     "composer": "Barbara Arens",
+     "performers": [
+      {
+       "name": "Adam B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "1.5 min",
+     "minutes": 1.5,
+     "wip": false,
+     "original": "Adam - Prelude VII by Barbara Arens, 1.5 mn"
+    },
+    {
+     "piece": "Children's Corner, L. 113: The Little Shepherd (bars 1–18)",
+     "composer": "Claude Debussy",
+     "performers": [
+      {
+       "name": "Lorne W.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~2.5 min",
+     "minutes": 2.5,
+     "wip": false,
+     "original": "Lorne – C. Debussy The Little Shepherd [bars 1-18] ~ 2.5 mn"
+    },
+    {
+     "piece": "Christmas Medley (arr. Jason Lyle Black)",
+     "composer": "Traditional",
+     "performers": [
+      {
+       "name": "Shauna O.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~4 min",
+     "minutes": 4,
+     "wip": false,
+     "original": "Shauna – Christmas medley arranged by Jason Lyle Black ~ 4 mn"
+    },
+    {
+     "piece": "The Seasons, Op. 37a: June (Barcarolle)",
+     "composer": "Pyotr Ilyich Tchaikovsky",
+     "performers": [
+      {
+       "name": "Megan W.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Megan - June (Barcarolle) - Op.37a No.6 - Tchaikovsky ~ 5 mn"
+    },
+    {
+     "piece": "Sonata No. 141",
+     "composer": "Domenico Scarlatti",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~4 min",
+     "minutes": 4,
+     "wip": true,
+     "original": "Claude – Sonata #141 by D. Scarlatti (WIP) ~ 4 mn"
+    },
+    {
+     "piece": "Fantasia No. 12 in A minor (3 movements)",
+     "composer": "Georg Philipp Telemann",
+     "performers": [
+      {
+       "name": "Kaylene D.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Kaylene, violin - Fantasia 12 in A minor, 3 movements by Telemann ~ 5mn"
+    },
+    {
+     "piece": "Spiegel im Spiegel",
+     "composer": "Arvo Pärt",
+     "performers": [
+      {
+       "name": "Kathleen B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "",
+     "minutes": null,
+     "wip": false,
+     "original": "Kathleen, piano - Spiegel im Spiegel by Arvo Part"
+    },
+    {
+     "piece": "This Guy's Disguised",
+     "composer": "Bradley Sowash",
+     "performers": [
+      {
+       "name": "Barbara L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1 min",
+     "minutes": 1,
+     "wip": false,
+     "original": "Barbara - This Guy's Disguised by Bradley Sowash (b. 1960) ~1 mn"
+    },
+    {
+     "piece": "Prelude No. 1 in C major, BWV 846 (Well-Tempered Clavier)",
+     "composer": "Johann Sebastian Bach",
+     "performers": [
+      {
+       "name": "Lorne W.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~3 min",
+     "minutes": 3,
+     "wip": false,
+     "original": "Lorne – JS Bach WTC Prelude in C Major ~3 mn"
+    },
+    {
+     "piece": "Suite for Viola, Group 1: No. 1 Prelude",
+     "composer": "Ralph Vaughan Williams",
+     "performers": [
+      {
+       "name": "Kaylene D.",
+       "instrument": "Viola"
+      }
+     ],
+     "length": "3.5 min",
+     "minutes": 3.5,
+     "wip": false,
+     "original": "Kaylene, viola - Suite for Viola prelude 1st first group by Vaughan Williams 3.5 mn"
     }
    ]
   }
