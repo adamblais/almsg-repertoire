@@ -59,6 +59,8 @@ async function init() {
   fillSelect('performer', f.performers);
   fillSelect('instrument', f.instruments);
   $('updated').textContent = `${meetingCount} meetings · last updated ${fmtDate(data.updated)}`;
+  const first = data.meetings[0]?.date;
+  if (first) $('since').textContent = new Date(first + 'T12:00:00').toLocaleDateString('en-CA', { month: 'long', year: 'numeric' });
   writeControls();
   render();
 }
