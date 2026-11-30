@@ -55,6 +55,8 @@ For each entry, follow these rules:
   the rest. "piano duet" → all Piano. "tenor"/"soprano" → "Voice". If you can't tell, set `"check": true`.
   Someone playing two instruments at once ("Ron, guitar and voice") is listed once per instrument
   (`{"name": "Ron R.", "instrument": "Guitar"}, {"name": "Ron R.", "instrument": "Voice"}`); the page merges them.
+- Ron sings while he plays: record his guitar songs as Guitar + Voice even when the program says only
+  "guitar", except when he accompanies others (e.g. "Song for a Winter's Night" with Kathleen and Edel).
 - A line listing several pieces for one performer gives one entry per piece. Pieces with no composer
   given and none known: composer "Unknown". Unknown length: `"length": ""`, `"minutes": null`.
 - `piece` / `composer`: tidy spelling and capitalization; use the composer's full common name, matching
