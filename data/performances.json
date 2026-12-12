@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-12",
  "meetings": [
   {
    "date": "2025-11-22",
@@ -5432,6 +5432,414 @@
      "minutes": 3.5,
      "wip": false,
      "original": "Kaylene, viola - Suite for Viola prelude 1st first group by Vaughan Williams 3.5 mn"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "format": "In person",
+   "venue": "Awaken Church",
+   "source": "Meeting ALMSG - December 12th, 2026 .docx",
+   "performances": [
+    {
+     "piece": "Hallelujah",
+     "composer": "Leonard Cohen",
+     "performers": [
+      {
+       "name": "Kathleen B.",
+       "instrument": "Piano"
+      },
+      {
+       "name": "Kaylene D.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "3 min",
+     "minutes": 3,
+     "wip": false,
+     "original": "Kathleen and Kaylene - Hallelujah - Leonard Cohen - 3 mins."
+    },
+    {
+     "piece": "Étude in C major",
+     "composer": "Anton Diabelli",
+     "performers": [
+      {
+       "name": "Barbara L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "",
+     "minutes": null,
+     "wip": false,
+     "original": "Etude in C Major by Anton Diabelli (1781-1858)"
+    },
+    {
+     "piece": "Andante in G minor",
+     "composer": "Georg Philipp Telemann",
+     "performers": [
+      {
+       "name": "Barbara L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "",
+     "minutes": null,
+     "wip": false,
+     "original": "Andante in G Minor by Georg Philipp Telemann (1681-1767)"
+    },
+    {
+     "piece": "This Guy's Disguised",
+     "composer": "Bradley Sowash",
+     "performers": [
+      {
+       "name": "Barbara L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "",
+     "minutes": null,
+     "wip": false,
+     "original": "This Guy's Disguised by Bradley Sowash (b. 1960)"
+    },
+    {
+     "piece": "Mary Had a Little Lamb (arr. Dianne Goolkasian Rahbee)",
+     "composer": "Traditional (English nursery rhyme)",
+     "performers": [
+      {
+       "name": "Barbara L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "",
+     "minutes": null,
+     "wip": false,
+     "original": "\"Mary Had a Little Lamb\" English nursery rhyme arr. Dianne G. Rahbee"
+    },
+    {
+     "piece": "The Wexford Carol",
+     "composer": "Traditional (Irish)",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      },
+      {
+       "name": "Edel L.",
+       "instrument": "Voice"
+      },
+      {
+       "name": "Nicole G.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "",
+     "minutes": null,
+     "wip": false,
+     "original": "Claude, Edel, voice and Nicole G., fiddle – The Wexford Carol"
+    },
+    {
+     "piece": "O Men from the Fields (arr. Herbert Hughes)",
+     "composer": "Traditional (Irish)",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      },
+      {
+       "name": "Jennifer E.",
+       "instrument": "Voice"
+      }
+     ],
+     "length": "~2.5 min",
+     "minutes": 2.5,
+     "wip": false,
+     "original": "Claude and Jennifer, voice - O men from the fields arr. H. Hughes ~ 2.5 mn"
+    },
+    {
+     "piece": "Arioso",
+     "composer": "Johann Sebastian Bach",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      },
+      {
+       "name": "Maki M.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~3 min",
+     "minutes": 3,
+     "wip": false,
+     "original": "Claude and Maki, violin - Arioso by JS Bach~3 mn"
+    },
+    {
+     "piece": "Silent Night",
+     "composer": "Franz Xaver Gruber",
+     "performers": [
+      {
+       "name": "Ron R.",
+       "instrument": "Guitar"
+      },
+      {
+       "name": "Ron R.",
+       "instrument": "Voice"
+      }
+     ],
+     "length": "~3 min",
+     "minutes": 3,
+     "wip": false,
+     "original": "Ron, guitar – Silent Night ~ 3 mn"
+    },
+    {
+     "piece": "Donkey Doodle",
+     "composer": "William Kroll",
+     "performers": [
+      {
+       "name": "Nami P.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~2 min",
+     "minutes": 2,
+     "wip": false,
+     "original": "Nami, violin - Donkey Doodle by William Kroll ~ 2mn"
+    },
+    {
+     "piece": "Le Onde",
+     "composer": "Ludovico Einaudi",
+     "performers": [
+      {
+       "name": "Adam B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~2 min",
+     "minutes": 2,
+     "wip": false,
+     "original": "Adam - Le Onde by Ludovico Einaudi ~ 2mn"
+    },
+    {
+     "piece": "Sonatina No. 2 on Three Christmas Carols: I. There's a Song in the Air & II. It Came Upon the Midnight Clear",
+     "composer": "Karl P. Harrington (melody)",
+     "performers": [
+      {
+       "name": "Ivy T.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~4 min",
+     "minutes": 4,
+     "wip": false,
+     "original": "Ivy - Sonatina No.2. Three Christmas Carols: The Song of Christmas. 1st Mvt ( There's a Song in the Air) & 2nd Mvt (It Came Upon the Midnight Clear). Based on the melody by Karl P. Harrington.  ~ 4 mn"
+    },
+    {
+     "piece": "Fantasia in D minor, K. 397",
+     "composer": "Wolfgang Amadeus Mozart",
+     "performers": [
+      {
+       "name": "Helen L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~3 min",
+     "minutes": 3,
+     "wip": true,
+     "original": "Helen – WA Mozart - Fantasia in D minor K.397 (WIP) ~ 3 min"
+    },
+    {
+     "piece": "The Seasons, Op. 37a: June (Barcarolle)",
+     "composer": "Pyotr Ilyich Tchaikovsky",
+     "performers": [
+      {
+       "name": "Megan W.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Megan - June (Barcarolle) - Op.37a No.6 - Tchaikovsky ~5 mn"
+    },
+    {
+     "piece": "Autumn Leaves (arr. G. Greeley)",
+     "composer": "Joseph Kosma",
+     "performers": [
+      {
+       "name": "Alan L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~3.5 min",
+     "minutes": 3.5,
+     "wip": false,
+     "original": "Alan - \"Autumn Leaves\" by Joseph Kosma arr. G. Greeley ~3.5 mn"
+    },
+    {
+     "piece": "Suite bergamasque: Prélude",
+     "composer": "Claude Debussy",
+     "performers": [
+      {
+       "name": "Nita G.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Nita - Prelude from Suite Bergamasque, C. Debussy ~ 5 mn"
+    },
+    {
+     "piece": "Violin Concerto in E major, BWV 1042: I. Allegro",
+     "composer": "Johann Sebastian Bach",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      },
+      {
+       "name": "Kaylene D.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~9 min",
+     "minutes": 9,
+     "wip": false,
+     "original": "Claude and Kaylene – JS Bach Concerto #2 in E major, BWV 1042 1st mvt ~ 9mn"
+    },
+    {
+     "piece": "Joy to the World",
+     "composer": "Lowell Mason",
+     "performers": [
+      {
+       "name": "Kathleen B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "1 min 15 sec",
+     "minutes": 1.25,
+     "wip": false,
+     "original": "Kathleen - Joy to the World - Christmas Carol - 1.15 mins."
+    },
+    {
+     "piece": "Winter Wonderland (arr. Dan Coates)",
+     "composer": "Felix Bernard",
+     "performers": [
+      {
+       "name": "Barbara L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "1 min",
+     "minutes": 1,
+     "wip": false,
+     "original": "Barbara - \"Winter Wonderland\" Arranged by Dan Coates - 1 mn"
+    },
+    {
+     "piece": "Ode to Joy",
+     "composer": "Ludwig van Beethoven",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      },
+      {
+       "name": "Maki M.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~1 min",
+     "minutes": 1,
+     "wip": false,
+     "original": "Claude and Maki, violin - Ode to joy ~ 1mn"
+    },
+    {
+     "piece": "Sonatina in C major, Op. 36 No. 1",
+     "composer": "Muzio Clementi",
+     "performers": [
+      {
+       "name": "Adam B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1 min 20 sec",
+     "minutes": 1.33,
+     "wip": false,
+     "original": "Adam - Sonatina in C Major, op. 36, no. 1 by Muzio Clementi ~ 1mn 20 sec"
+    },
+    {
+     "piece": "Ukrainian Bell Carol (Shchedryk)",
+     "composer": "Mykola Leontovych",
+     "performers": [
+      {
+       "name": "Ivy T.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1.5 min",
+     "minutes": 1.5,
+     "wip": false,
+     "original": "Ivy - Ukrainian Bell Carol by M. Leontovich ~ 1.5 mn"
+    },
+    {
+     "piece": "Petite Suite, L. 65: III. Menuet",
+     "composer": "Claude Debussy",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      },
+      {
+       "name": "Megan W.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~4 min",
+     "minutes": 4,
+     "wip": true,
+     "original": "Claude and Megan - Petite Suite, L.65: III. Menuet - C. Debussy (WIP  ~ 4 mn)"
+    },
+    {
+     "piece": "Étude in G-flat major, Op. 10 No. 5 “Black Keys”",
+     "composer": "Frédéric Chopin",
+     "performers": [
+      {
+       "name": "Nami P.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~4 min",
+     "minutes": 4,
+     "wip": false,
+     "original": "Nami, piano - Etude Op. 10-No. 5 (Black Keys) by F. Chopin ~4 mn"
+    },
+    {
+     "piece": "Theme from Cinema Paradiso (arr. Francesco Parrino)",
+     "composer": "Ennio Morricone",
+     "performers": [
+      {
+       "name": "Nita G.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Nita - Theme from Cinema Paradiso by Ennio Morricone, arr. by Francesco Parrino ~ 5 mn"
+    },
+    {
+     "piece": "Fantasia No. 12 in A minor (3 movements)",
+     "composer": "Georg Philipp Telemann",
+     "performers": [
+      {
+       "name": "Kaylene D.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Kaylene, violin - Fantasia 12 in A minor, 3 movements by Telemann ~ 5 mn"
     }
    ]
   }
