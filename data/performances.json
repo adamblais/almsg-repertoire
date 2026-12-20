@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "meetings": [
   {
    "date": "2025-11-22",
@@ -5840,6 +5840,210 @@
      "minutes": 5,
      "wip": false,
      "original": "Kaylene, violin - Fantasia 12 in A minor, 3 movements by Telemann ~ 5 mn"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "format": "Zoom",
+   "venue": null,
+   "source": "Meeting ALMSG - December 19th, 2026.docx",
+   "performances": [
+    {
+     "piece": "Hallelujah",
+     "composer": "Leonard Cohen",
+     "performers": [
+      {
+       "name": "Kathleen B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~3 min",
+     "minutes": 3,
+     "wip": false,
+     "original": "Kathleen, piano - Hallelujah - Leonard Cohen ~ 3 mins"
+    },
+    {
+     "piece": "The Huron Carol (arr. Phillip Keveren)",
+     "composer": "Traditional",
+     "performers": [
+      {
+       "name": "Joanne M.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~2 min",
+     "minutes": 2,
+     "wip": false,
+     "original": "Joanne (Piano Recording) - \"The Huron Carol\" arr. by Phillip Keveren ~ 2 mn"
+    },
+    {
+     "piece": "Song Without Words, Op. 30 No. 3 “Consolation”",
+     "composer": "Felix Mendelssohn",
+     "performers": [
+      {
+       "name": "Sandra L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Sandra - Consolation Op. 30 no. 3 Felix Mendelssohn ~ 5 mn"
+    },
+    {
+     "piece": "Thinking of Summer",
+     "composer": "Catherine Rollin",
+     "performers": [
+      {
+       "name": "Nicole A.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1.5 min",
+     "minutes": 1.5,
+     "wip": true,
+     "original": "Nicole A. - Thinking of Summer by Catherine Rollins (WIP) ~ 1.5 mn"
+    },
+    {
+     "piece": "Cello Suite No. 3 in C major, BWV 1009: Bourrée",
+     "composer": "Johann Sebastian Bach",
+     "performers": [
+      {
+       "name": "Nami P.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Nami, violin – Bourrée by J.S.Bach from Cello Suite No. 3 in C major BWV 1009 ~ 5mn"
+    },
+    {
+     "piece": "Piano Sonata No. 2 in A major, Op. 2 No. 2: IV. Rondo. Grazioso (excerpts)",
+     "composer": "Ludwig van Beethoven",
+     "performers": [
+      {
+       "name": "Graham E.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~4 min",
+     "minutes": 4,
+     "wip": false,
+     "original": "Graham - excerpts from Beethoven's Piano Sonata in A major, op. 2 no. 2, 4th movement - Rondo grazioso. ~ 4 mn"
+    },
+    {
+     "piece": "Romance in D-flat major, Op. 24 No. 9",
+     "composer": "Jean Sibelius",
+     "performers": [
+      {
+       "name": "Megan W.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Megan -  Romance Op. 24 No. 9 by J. Sibelius - ~ 5 mn"
+    },
+    {
+     "piece": "Eine kleine Gigue in G major, K. 574",
+     "composer": "Wolfgang Amadeus Mozart",
+     "performers": [
+      {
+       "name": "Claude V.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1.5 min",
+     "minutes": 1.5,
+     "wip": false,
+     "original": "Claude – WA Mozart, Eine Kleine Gigue K574 ~ 1.5 mn"
+    },
+    {
+     "piece": "Fantasia No. 12 in A minor",
+     "composer": "Georg Philipp Telemann",
+     "performers": [
+      {
+       "name": "Kaylene D.",
+       "instrument": "Violin"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Kaylene, violin - Fantasia 12 in A minor by Telemann ~ 5 mn"
+    },
+    {
+     "piece": "Joy to the World",
+     "composer": "Lowell Mason",
+     "performers": [
+      {
+       "name": "Kathleen B.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~1 min",
+     "minutes": 1,
+     "wip": false,
+     "original": "Kathleen - Joy to the World ~ 1 min"
+    },
+    {
+     "piece": "Untitled, Op. 68 No. 26 (Album for the Young)",
+     "composer": "Robert Schumann",
+     "performers": [
+      {
+       "name": "Sandra L.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Sandra - No. 26 (Untitled) Album Für die Jugend Op 68 Robert Schumann ~ 5 mn"
+    },
+    {
+     "piece": "Piano Sonata No. 8 in C minor, Op. 13 “Pathétique”: II. Adagio cantabile",
+     "composer": "Ludwig van Beethoven",
+     "performers": [
+      {
+       "name": "Nami P.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~5 min",
+     "minutes": 5,
+     "wip": false,
+     "original": "Nami, piano - Sonata (Pathétique) Op.13 No. 8 - 2nd mvt by L. van Beethoven ~ 5mn"
+    },
+    {
+     "piece": "Intermezzo in B minor, Op. 119 No. 1",
+     "composer": "Johannes Brahms",
+     "performers": [
+      {
+       "name": "Megan W.",
+       "instrument": "Piano"
+      }
+     ],
+     "length": "~2 min",
+     "minutes": 2,
+     "wip": true,
+     "original": "Megan - Intermezzo Op. 119 No. 1 by J. Brahms (WIP) ~ 2mn"
+    },
+    {
+     "piece": "Suite for Viola, Group 1: No. 1 Prelude",
+     "composer": "Ralph Vaughan Williams",
+     "performers": [
+      {
+       "name": "Kaylene D.",
+       "instrument": "Viola"
+      }
+     ],
+     "length": "3.5 min",
+     "minutes": 3.5,
+     "wip": false,
+     "original": "Kaylene, viola - Prelude from Group 1 Suite for Viola by R. Vaughan Williams 3.5 mn"
     }
    ]
   }
